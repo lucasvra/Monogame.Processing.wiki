@@ -17,9 +17,9 @@
 - ✅ push()
 - ✅ pushStyle()
 - ✅ redraw()
-- ⬜️ setLocation()
-- ⬜️ setResizable()
-- ⬜️ setTitle()
+- ✅ setLocation()
+- ✅ setResizable()
+- ✅ setTitle()
 - ✅ setup()
 - ⬜️ thread()
 
@@ -30,8 +30,8 @@
 - ⬜️ delay()
 - ⬜️ displayDensity()
 - ⬜️ focused
-- ⬜️ frameCount
-- ✅ frameRate()
+- ✅ frameCount
+- ✅ frameRate() ( _Implemented as FrameRate()_ )
 - ✅ frameRate
 - ✅ fullScreen()
 - ✅ height
