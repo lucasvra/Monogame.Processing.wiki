@@ -26,7 +26,7 @@
 
 ### Environment
 
-- ⬜️ cursor()
+- ✅ cursor() (*partially*)
 - ✅ delay()
 - ⬜️ displayDensity()
 - ⬜️ focused
@@ -35,7 +35,7 @@
 - ✅ frameRate
 - ✅ fullScreen()
 - ✅ height
-- ⬜️ noCursor()
+- ✅ noCursor()
 - ✅ noSmooth()
 - ⬜️ pixelDensity()
 - ⬜️ pixelHeight
@@ -352,14 +352,14 @@
 
 - ⬜️ createFont()
 - ⬜️ loadFont()
-- ⬜️ text()
+- ✅ text()
 - ⬜️ textFont()
 
 ### Attributes
 
 - ⬜️ textAlign()
 - ⬜️ textLeading()
-- ⬜️ textMode()
+- ✅ textMode()
 - ⬜️ textSize()
 - ⬜️ textWidth()
 
