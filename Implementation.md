@@ -21,7 +21,7 @@
 - ✅ setResizable()
 - ✅ setTitle()
 - ✅ setup()
-- ⬜️ thread()
+- ✅ thread()
 
 
 ### Environment
