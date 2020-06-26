@@ -27,7 +27,7 @@
 ### Environment
 
 - ⬜️ cursor()
-- ⬜️ delay()
+- ✅ delay()
 - ⬜️ displayDensity()
 - ⬜️ focused
 - ✅ frameCount
@@ -60,28 +60,28 @@
 
 ### String Functions
 
-- ⬜️ join()
-- ⬜️ match()
-- ⬜️ matchAll()
-- ⬜️ nf()
-- ⬜️ nfc()
-- ⬜️ nfp()
-- ⬜️ nfs()
-- ⬜️ split()
-- ⬜️ splitTokens()
-- ⬜️ trim()
+- ✅ join()
+- ✅ match()
+- ✅ matchAll()
+- ✅ nf()
+- ✅ nfc()
+- ✅ nfp()
+- ✅ nfs()
+- ✅ split()
+- ✅ splitTokens()
+- ✅ trim()
 
 ### Array Functions
 
-- ⬜️ append()
-- ⬜️ arrayCopy()
-- ⬜️ concat()
-- ⬜️ expand()
-- ⬜️ reverse()
-- ⬜️ shorten()
-- ⬜️ sort()
-- ⬜️ splice()
-- ⬜️ subset()
+- ✅ append()
+- ✅ arrayCopy()
+- ✅ concat()
+- ✅ expand()
+- ✅ reverse()
+- ✅ shorten()
+- ✅ sort()
+- ✅ splice()
+- ✅ subset()
 
 ### Shape
 
@@ -197,9 +197,9 @@
 
 ### Text Area
 
-- ⬜️ print()
-- ⬜️ printArray()
-- ⬜️ println()
+- ✅ print()
+- ✅ printArray()
+- ✅ println()
 
 ### Image
 
@@ -226,9 +226,9 @@
 
 ### Transform
 
-- ⬜️ applyMatrix()
+- ✅ applyMatrix()
 - ✅ popMatrix()
-- ⬜️ printMatrix()
+- ✅ printMatrix()
 - ✅ pushMatrix()
 - ✅ resetMatrix()
 - ✅ rotate()
