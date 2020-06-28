@@ -282,7 +282,7 @@
 ### Color Setting
 
 - ✅ background()
-- ⬜️ clear()
+- ✅ clear()
 - ⬜️ colorMode()
 - ✅ fill()
 - ✅ noFill()
