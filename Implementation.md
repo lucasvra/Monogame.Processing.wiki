@@ -47,16 +47,16 @@
 
 ### Conversion
 
-- ⬜️ binary()
-- ⬜️ boolean()
+- ✅ binary()
+- ✅ boolean()
 - ⬜️ byte()
 - ⬜️ char()
 - ⬜️ float()
-- ⬜️ hex()
+- ✅ hex()
 - ⬜️ int()
 - ⬜️ str()
-- ⬜️ unbinary()
-- ⬜️ unhex()
+- ✅ unbinary()
+- ✅ unhex()
 
 ### String Functions
 
@@ -105,11 +105,11 @@
 
 - ✅ bezier()
 - ⬜️ bezierDetail()
-- ⬜️ bezierPoint()
+- ✅ bezierPoint()
 - ⬜️ bezierTangent()
 - ✅ curve()
 - ⬜️ curveDetail()
-- ⬜️ curvePoint()
+- ✅ curvePoint()
 - ⬜️ curveTangent()
 - ⬜️ curveTightness()
 
@@ -203,8 +203,8 @@
 
 ### Image
 
-- ⬜️ save()
-- ⬜️ saveFrame()
+- ✅ save()
+- ✅ saveFrame()
 
 ### Files
 
@@ -265,12 +265,12 @@
 
 ### Coordinates
 
-- ⬜️ modelX()
-- ⬜️ modelY()
-- ⬜️ modelZ()
-- ⬜️ screenX()
-- ⬜️ screenY()
-- ⬜️ screenZ()
+- ✅ modelX()
+- ✅ modelY()
+- ✅ modelZ()
+- ✅ screenX()
+- ✅ screenY()
+- ✅ screenZ()
 
 ### Material Properties
 
@@ -311,9 +311,9 @@
 - ✅ image()
 - ⬜️ imageMode()
 - ✅ loadImage()
-- ⬜️ noTint()
+- ✅ noTint()
 - ⬜️ requestImage()
-- ⬜️ tint()
+- ✅ tint()
 - ⬜️ Textures
 - ⬜️ texture()
 - ⬜️ textureMode()
@@ -321,9 +321,9 @@
 
 ### Pixels
 
-- ⬜️ blend()
+- ✅ blend() (some of the blend modes)
 - ✅ copy()
-- ⬜️ filter()
+- ✅ filter() (some of the filters)
 - ✅ get()
 - ✅ loadPixels()
 - ✅ pixels[]
@@ -332,7 +332,7 @@
 
 ### Rendering
 
-- ⬜️ blendMode()
+- ✅ blendMode() (some of the blend modes)
 - ⬜️ clip()
 - ⬜️ createGraphics()
 - ⬜️ hint()
@@ -406,11 +406,11 @@
 
 ### Random
 
-- ⬜️ noise()
-- ⬜️ noiseDetail()
-- ⬜️ noiseSeed()
+- ✅ noise()
+- ✅ noiseDetail()
+- ✅ noiseSeed()
 - ✅ random()
-- ⬜️ randomGaussian()
+- ✅ randomGaussian()
 - ✅ randomSeed()
 
 ### Constants
@@ -420,3 +420,14 @@
 - ✅ QUARTER_PI
 - ✅ TAU
 - ✅ TWO_PI
+
+### Sound
+
+- ✅ WhiteNoise
+- ✅ PinkNoise
+- ✅ BrownNoise
+- ✅ SinOsc
+- ✅ SawOsc
+- ✅ SqrOsc
+- ✅ TriOsc
+- ✅ Pulse
