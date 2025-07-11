@@ -357,7 +357,7 @@
 
 ### Attributes
 
-- ⬜️ textAlign()
+- ✅ textAlign()
 - ⬜️ textLeading()
 - ✅ textMode()
 - ⬜️ textSize()
